@@ -57,3 +57,19 @@ datasets/
 resnet50_augmented.keras
 *.keras
 .env
+
+# --- waste-exp (experiments for the paper) ---
+# downloaded images and decoded-image caches
+waste-exp/data/
+waste-exp/cache/
+waste-exp/cache_cmp/
+waste-exp/data_check/
+# models and exports (too large for git)
+waste-exp/saved_model/
+waste-exp/**/tflite/
+# generated
+waste-exp/paper_tables/
+waste-exp/results_test/
+waste-exp/android_bench*.csv
+waste-exp/android_bench_device.txt
+__pycache__/

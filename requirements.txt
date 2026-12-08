@@ -1,0 +1,12 @@
+# Linux / WSL2 with an NVIDIA GPU: pip install "tensorflow[and-cuda]>=2.16"
+tensorflow>=2.16
+keras>=3.6
+numpy
+pandas
+scikit-learn
+scipy
+pillow
+imagehash
+matplotlib
+# optional, newer TFLite interpreter (falls back to tf.lite.Interpreter)
+# ai-edge-litert

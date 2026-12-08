@@ -1,0 +1,59 @@
+{
+  "raw_images": 43479,
+  "unreadable": 0,
+  "unique_md5": 25369,
+  "exact_redundant_copies": 18110,
+  "near_duplicate_pairs_not_exact": 5464,
+  "thresholds": {
+    "phash64": 8,
+    "phash256": 32
+  },
+  "groups_total": 23412,
+  "groups_with_duplicates": 16452,
+  "groups_spanning_sources": 13836,
+  "conflict_groups": 5,
+  "conflict_images": 21,
+  "removed_as_duplicates": 20067,
+  "final_clean_images": 23407,
+  "clean_split_sizes": {
+    "train": 16384,
+    "test": 3512,
+    "val": 3511
+  },
+  "leaky_split_sizes": {
+    "train": 30435,
+    "test": 6522,
+    "val": 6522
+  },
+  "leaky_test_with_exact_copy_in_train": 0.568537,
+  "leaky_test_with_exact_or_near_copy_in_train": 0.624502,
+  "per_source_raw": {
+    "gd_kunwar": 17937,
+    "abla_12class": 15515,
+    "recyclable_household": 7500,
+    "trashnet": 2527
+  },
+  "per_source_unique_within_source": {
+    "abla_12class": 15496,
+    "gd_kunwar": 17937,
+    "recyclable_household": 5277,
+    "trashnet": 2524
+  },
+  "per_source_in_clean": {
+    "abla_12class": 15362,
+    "recyclable_household": 4359,
+    "gd_kunwar": 3685,
+    "trashnet": 1
+  },
+  "unique_images_shared_between_sources": {
+    "abla_12class&gd_kunwar": 13342,
+    "gd_kunwar&trashnet": 2120,
+    "abla_12class&trashnet": 2355
+  },
+  "per_source_unique_also_in_other_source": {
+    "abla_12class": 13745,
+    "gd_kunwar": 13510,
+    "recyclable_household": 0,
+    "trashnet": 2523
+  }
+}

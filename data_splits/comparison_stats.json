@@ -1,0 +1,53 @@
+{
+  "abla12": {
+    "images": 15515,
+    "classes": {
+      "clothes": 5325,
+      "shoes": 1977,
+      "paper": 1050,
+      "biological": 985,
+      "battery": 945,
+      "cardboard": 891,
+      "plastic": 865,
+      "white-glass": 775,
+      "metal": 769,
+      "trash": 697,
+      "green-glass": 629,
+      "brown-glass": 607
+    },
+    "split_sizes": {
+      "train": 12412,
+      "test": 1552,
+      "val": 1551
+    },
+    "test_with_exact_copy_in_train": 0.002577,
+    "test_with_exact_or_near_copy_in_train": 0.014175
+  },
+  "gd": {
+    "images": 12259,
+    "classes": {
+      "clothes": 1892,
+      "glass": 1736,
+      "plastic": 1597,
+      "shoes": 1449,
+      "cardboard": 1411,
+      "paper": 1336,
+      "metal": 930,
+      "battery": 756,
+      "biological": 699,
+      "trash": 453
+    },
+    "split_sizes": {
+      "train": 9807,
+      "val": 1226,
+      "test": 1226
+    },
+    "test_with_exact_copy_in_train": 0.0,
+    "test_with_exact_or_near_copy_in_train": 0.004078,
+    "class_root": "/home/popes/waste-exp/data/gd/standardized_256",
+    "unique_md5": 12259,
+    "unique_images_also_in_corpus_abla_12class": 0,
+    "unique_images_also_in_corpus_gd_kunwar": 0,
+    "unique_images_also_in_corpus_recyclable_household": 0
+  }
+}
